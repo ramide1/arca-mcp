@@ -1,0 +1,25 @@
+{
+  "name": "arca-mcp",
+  "version": "1.0.0",
+  "description": "ARCA MCP server",
+  "scripts": {
+    "start": "bun src/main.ts"
+  },
+  "author": "ramide1",
+  "license": "MIT",
+  "module": "src/main.ts",
+  "type": "module",
+  "private": true,
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^7.0.2"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.29.0",
+    "soap": "^1.10.0",
+    "xmlbuilder2": "^4.0.3",
+    "zod": "3.25.76"
+  }
+}
